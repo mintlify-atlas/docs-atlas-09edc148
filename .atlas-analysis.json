@@ -1,0 +1,116 @@
+{
+  "projectType": "saas",
+  "projectName": "Hono oRPC Chat",
+  "projectDescription": "A modern full-stack TypeScript chat application showcasing end-to-end type safety with Hono, oRPC, Drizzle ORM, Better-Auth, TanStack Router/Query, and an integrated AI assistant.",
+  "theme": "palm",
+  "primaryColor": "#6366f1",
+  "lightColor": "#818cf8",
+  "darkColor": "#4338ca",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Overview",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "project-structure"
+            ]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": [
+              "concepts/monorepo",
+              "concepts/type-safety",
+              "concepts/real-time-streaming"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Backend",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "backend/overview",
+              "backend/hono-setup",
+              "backend/orpc-contracts"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "backend/authentication",
+              "backend/database",
+              "backend/ai-integration"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Frontend",
+        "groups": [
+          {
+            "group": "Architecture",
+            "pages": [
+              "frontend/overview",
+              "frontend/routing",
+              "frontend/data-fetching"
+            ]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "frontend/real-time-messages",
+              "frontend/ai-chat"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Endpoints",
+            "pages": [
+              "api-reference/overview",
+              "api-reference/channels",
+              "api-reference/messages",
+              "api-reference/users"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "End-to-end TypeScript type safety from database to UI",
+    "oRPC contracts with auto-generated OpenAPI documentation",
+    "Real-time message streaming via Server-Sent Events",
+    "Better-Auth with email/password and Google OAuth",
+    "AI assistant with tool calling and multi-model support via OpenRouter",
+    "Drizzle ORM with automatic Zod schema generation",
+    "TanStack Router file-based routing with type-safe guards",
+    "TanStack Query integration with oRPC for automatic query hooks",
+    "Monorepo architecture with Bun workspaces"
+  ],
+  "publicApiSurface": [
+    "GET /api/rpc/chat/channel — Get user's channels",
+    "POST /api/rpc/chat/channel — Create a new channel",
+    "GET /api/rpc/chat/channel/{uuid} — Get a channel by ID",
+    "DELETE /api/rpc/chat/channel/{uuid} — Delete a channel",
+    "POST /api/rpc/chat/channel/{uuid}/leave — Leave a channel",
+    "POST /api/rpc/chat/channel/{uuid}/remove-member — Remove a member",
+    "POST /api/rpc/chat/channel/{uuid}/add-members — Add members",
+    "GET /api/rpc/chat/channel/{uuid}/settings — Get channel settings",
+    "POST /api/rpc/chat/channel/{uuid}/settings — Set channel settings",
+    "GET /api/rpc/chat/channel/{uuid}/message — Get channel messages",
+    "POST /api/rpc/chat/channel/{uuid}/message — Send a message",
+    "GET /api/rpc/chat/channel/{uuid}/message/stream — Stream messages (SSE)",
+    "POST /api/rpc/user/search — Search for users",
+    "GET /api/auth/** — Better-Auth authentication endpoints"
+  ]
+}
